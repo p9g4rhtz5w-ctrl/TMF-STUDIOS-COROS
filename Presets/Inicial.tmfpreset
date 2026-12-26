@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<TMFPRESET name="Inicial" category="MIXED CHOIR">
+  <PARAM id="layer0_on" value="1.0"/>
+  <PARAM id="layer1_on" value="1.0"/>
+  <PARAM id="layer2_on" value="1.0"/>
+  <PARAM id="layer3_on" value="0.0"/>
+  <PARAM id="layer4_on" value="0.0"/>
+  <PARAM id="layer5_on" value="0.0"/>
+  <PARAM id="layer6_on" value="0.0"/>
+  <PARAM id="layer7_on" value="0.0"/>
+  <PARAM id="layer8_on" value="0.0"/>
+  <PARAM id="chord" value="0.0"/>
+</TMFPRESET>

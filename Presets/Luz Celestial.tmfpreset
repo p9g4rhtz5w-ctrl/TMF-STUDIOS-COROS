@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<TMFPRESET name="Luz Celestial" category="ANGELIC">
+  <PARAM id="ensemble" value="28.0"/>
+  <PARAM id="octUp" value="1.0"/>
+  <PARAM id="formant" value="2.0"/>
+  <PARAM id="attack" value="0.6000000238418579"/>
+  <PARAM id="release" value="2.5"/>
+  <PARAM id="air" value="4.0"/>
+  <PARAM id="hpFreq" value="180.0"/>
+  <PARAM id="mic" value="1.0"/>
+  <PARAM id="revType" value="3.0"/>
+  <PARAM id="revDecay" value="4.5"/>
+  <PARAM id="revMix" value="0.3600000143051147"/>
+  <PARAM id="layer0_on" value="1.0"/>
+  <PARAM id="layer1_on" value="0.0"/>
+  <PARAM id="layer2_on" value="0.0"/>
+  <PARAM id="layer3_on" value="0.0"/>
+  <PARAM id="layer4_on" value="0.0"/>
+  <PARAM id="layer5_on" value="0.0"/>
+  <PARAM id="layer6_on" value="1.0"/>
+  <PARAM id="layer7_on" value="0.0"/>
+  <PARAM id="layer8_on" value="1.0"/>
+  <PARAM id="chord" value="1.0"/>
+</TMFPRESET>

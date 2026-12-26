@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<TMFPRESET name="Brillo Pop" category="POP CHOIR">
+  <PARAM id="ensemble" value="12.0"/>
+  <PARAM id="humanize" value="0.300000011920929"/>
+  <PARAM id="vibDepth" value="8.0"/>
+  <PARAM id="hpFreq" value="140.0"/>
+  <PARAM id="air" value="3.0"/>
+  <PARAM id="presence" value="2.0"/>
+  <PARAM id="choOn" value="1.0"/>
+  <PARAM id="choMix" value="0.300000011920929"/>
+  <PARAM id="revType" value="3.0"/>
+  <PARAM id="revDecay" value="1.600000023841858"/>
+  <PARAM id="revMix" value="0.1800000071525574"/>
+  <PARAM id="layer0_on" value="1.0"/>
+  <PARAM id="layer1_on" value="1.0"/>
+  <PARAM id="layer2_on" value="0.0"/>
+  <PARAM id="layer3_on" value="0.0"/>
+  <PARAM id="layer4_on" value="0.0"/>
+  <PARAM id="layer5_on" value="0.0"/>
+  <PARAM id="layer6_on" value="0.0"/>
+  <PARAM id="layer7_on" value="0.0"/>
+  <PARAM id="layer8_on" value="1.0"/>
+  <PARAM id="chord" value="1.0"/>
+</TMFPRESET>

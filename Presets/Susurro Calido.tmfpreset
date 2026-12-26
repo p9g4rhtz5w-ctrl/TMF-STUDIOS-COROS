@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<TMFPRESET name="Susurro Calido" category="SOFT CHOIR">
+  <PARAM id="ensemble" value="12.0"/>
+  <PARAM id="attack" value="0.5"/>
+  <PARAM id="release" value="1.200000047683716"/>
+  <PARAM id="vowelA" value="6.0"/>
+  <PARAM id="breath" value="0.5"/>
+  <PARAM id="cutoff" value="6500.0"/>
+  <PARAM id="vibDepth" value="8.0"/>
+  <PARAM id="revType" value="2.0"/>
+  <PARAM id="revMix" value="0.2599999904632568"/>
+  <PARAM id="layer0_on" value="0.0"/>
+  <PARAM id="layer1_on" value="1.0"/>
+  <PARAM id="layer2_on" value="1.0"/>
+  <PARAM id="layer3_on" value="0.0"/>
+  <PARAM id="layer4_on" value="0.0"/>
+  <PARAM id="layer5_on" value="1.0"/>
+  <PARAM id="layer6_on" value="0.0"/>
+  <PARAM id="layer7_on" value="0.0"/>
+  <PARAM id="layer8_on" value="0.0"/>
+  <PARAM id="chord" value="1.0"/>
+</TMFPRESET>

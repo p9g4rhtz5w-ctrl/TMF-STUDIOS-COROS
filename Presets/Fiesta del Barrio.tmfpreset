@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<TMFPRESET name="Fiesta del Barrio" category="LATIN CHOIR">
+  <PARAM id="ensemble" value="16.0"/>
+  <PARAM id="humanize" value="0.6499999761581421"/>
+  <PARAM id="vowelA" value="7.0"/>
+  <PARAM id="attack" value="0.01999999955296516"/>
+  <PARAM id="release" value="0.25"/>
+  <PARAM id="presence" value="3.0"/>
+  <PARAM id="vibDepth" value="16.0"/>
+  <PARAM id="revType" value="2.0"/>
+  <PARAM id="revDecay" value="1.299999952316284"/>
+  <PARAM id="revMix" value="0.1800000071525574"/>
+  <PARAM id="layer0_on" value="1.0"/>
+  <PARAM id="layer1_on" value="0.0"/>
+  <PARAM id="layer2_on" value="1.0"/>
+  <PARAM id="layer3_on" value="0.0"/>
+  <PARAM id="layer4_on" value="0.0"/>
+  <PARAM id="layer5_on" value="0.0"/>
+  <PARAM id="layer6_on" value="0.0"/>
+  <PARAM id="layer7_on" value="1.0"/>
+  <PARAM id="layer8_on" value="1.0"/>
+  <PARAM id="chord" value="3.0"/>
+</TMFPRESET>

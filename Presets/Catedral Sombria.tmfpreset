@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<TMFPRESET name="Catedral Sombria" category="DARK CHOIR">
+  <PARAM id="ensemble" value="32.0"/>
+  <PARAM id="formant" value="-3.0"/>
+  <PARAM id="vowelA" value="4.0"/>
+  <PARAM id="vowelB" value="5.0"/>
+  <PARAM id="vowelMorph" value="0.300000011920929"/>
+  <PARAM id="cutoff" value="3200.0"/>
+  <PARAM id="reso" value="1.200000047683716"/>
+  <PARAM id="attack" value="0.699999988079071"/>
+  <PARAM id="release" value="3.0"/>
+  <PARAM id="revType" value="1.0"/>
+  <PARAM id="revDamp" value="0.699999988079071"/>
+  <PARAM id="revDecay" value="7.0"/>
+  <PARAM id="revMix" value="0.4000000059604645"/>
+  <PARAM id="layer0_on" value="0.0"/>
+  <PARAM id="layer1_on" value="0.0"/>
+  <PARAM id="layer2_on" value="1.0"/>
+  <PARAM id="layer3_on" value="1.0"/>
+  <PARAM id="layer4_on" value="1.0"/>
+  <PARAM id="layer5_on" value="0.0"/>
+  <PARAM id="layer6_on" value="0.0"/>
+  <PARAM id="layer7_on" value="0.0"/>
+  <PARAM id="layer8_on" value="0.0"/>
+  <PARAM id="chord" value="2.0"/>
+</TMFPRESET>

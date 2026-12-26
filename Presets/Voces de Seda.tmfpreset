@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<TMFPRESET name="Voces de Seda" category="FEMALE CHOIR">
+  <PARAM id="ensemble" value="24.0"/>
+  <PARAM id="formant" value="1.0"/>
+  <PARAM id="vowelA" value="7.0"/>
+  <PARAM id="mic" value="1.0"/>
+  <PARAM id="attack" value="0.2000000029802322"/>
+  <PARAM id="release" value="1.100000023841858"/>
+  <PARAM id="air" value="2.5"/>
+  <PARAM id="revType" value="3.0"/>
+  <PARAM id="revMix" value="0.2800000011920929"/>
+  <PARAM id="layer0_on" value="1.0"/>
+  <PARAM id="layer1_on" value="1.0"/>
+  <PARAM id="layer2_on" value="0.0"/>
+  <PARAM id="layer3_on" value="0.0"/>
+  <PARAM id="layer4_on" value="0.0"/>
+  <PARAM id="layer5_on" value="0.0"/>
+  <PARAM id="layer6_on" value="0.0"/>
+  <PARAM id="layer7_on" value="0.0"/>
+  <PARAM id="layer8_on" value="1.0"/>
+  <PARAM id="chord" value="1.0"/>
+</TMFPRESET>

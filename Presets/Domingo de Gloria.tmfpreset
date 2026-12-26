@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<TMFPRESET name="Domingo de Gloria" category="GOSPEL">
+  <PARAM id="ensemble" value="24.0"/>
+  <PARAM id="vibDepth" value="26.0"/>
+  <PARAM id="vibRate" value="5.800000190734863"/>
+  <PARAM id="vowelB" value="7.0"/>
+  <PARAM id="vowelMorph" value="0.5"/>
+  <PARAM id="attack" value="0.05999999865889549"/>
+  <PARAM id="release" value="0.5"/>
+  <PARAM id="presence" value="2.5"/>
+  <PARAM id="revType" value="2.0"/>
+  <PARAM id="revDecay" value="1.799999952316284"/>
+  <PARAM id="revMix" value="0.2000000029802322"/>
+  <PARAM id="satOn" value="1.0"/>
+  <PARAM id="satDrive" value="4.0"/>
+  <PARAM id="layer0_on" value="1.0"/>
+  <PARAM id="layer1_on" value="1.0"/>
+  <PARAM id="layer2_on" value="1.0"/>
+  <PARAM id="layer3_on" value="0.0"/>
+  <PARAM id="layer4_on" value="0.0"/>
+  <PARAM id="layer5_on" value="0.0"/>
+  <PARAM id="layer6_on" value="0.0"/>
+  <PARAM id="layer7_on" value="0.0"/>
+  <PARAM id="layer8_on" value="1.0"/>
+  <PARAM id="chord" value="0.0"/>
+</TMFPRESET>

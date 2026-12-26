@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<TMFPRESET name="Muralla Heroica" category="EPIC CHOIR">
+  <PARAM id="ensemble" value="48.0"/>
+  <PARAM id="humanize" value="0.699999988079071"/>
+  <PARAM id="attack" value="0.25"/>
+  <PARAM id="release" value="1.799999952316284"/>
+  <PARAM id="air" value="2.0"/>
+  <PARAM id="revType" value="1.0"/>
+  <PARAM id="revSize" value="0.8999999761581421"/>
+  <PARAM id="revDecay" value="5.5"/>
+  <PARAM id="revMix" value="0.3499999940395355"/>
+  <PARAM id="width" value="1.399999976158142"/>
+  <PARAM id="layer0_on" value="1.0"/>
+  <PARAM id="layer1_on" value="1.0"/>
+  <PARAM id="layer2_on" value="1.0"/>
+  <PARAM id="layer3_on" value="1.0"/>
+  <PARAM id="layer4_on" value="0.0"/>
+  <PARAM id="layer5_on" value="0.0"/>
+  <PARAM id="layer6_on" value="0.0"/>
+  <PARAM id="layer7_on" value="0.0"/>
+  <PARAM id="layer8_on" value="0.0"/>
+  <PARAM id="chord" value="2.0"/>
+</TMFPRESET>

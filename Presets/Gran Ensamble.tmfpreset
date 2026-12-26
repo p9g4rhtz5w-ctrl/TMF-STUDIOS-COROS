@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<TMFPRESET name="Gran Ensamble" category="MIXED CHOIR">
+  <PARAM id="ensemble" value="36.0"/>
+  <PARAM id="humanize" value="0.6000000238418579"/>
+  <PARAM id="release" value="1.299999952316284"/>
+  <PARAM id="revDecay" value="3.200000047683716"/>
+  <PARAM id="revMix" value="0.2700000107288361"/>
+  <PARAM id="width" value="1.25"/>
+  <PARAM id="layer0_on" value="1.0"/>
+  <PARAM id="layer1_on" value="1.0"/>
+  <PARAM id="layer2_on" value="1.0"/>
+  <PARAM id="layer3_on" value="1.0"/>
+  <PARAM id="layer4_on" value="0.0"/>
+  <PARAM id="layer5_on" value="0.0"/>
+  <PARAM id="layer6_on" value="0.0"/>
+  <PARAM id="layer7_on" value="0.0"/>
+  <PARAM id="layer8_on" value="0.0"/>
+  <PARAM id="chord" value="0.0"/>
+</TMFPRESET>
