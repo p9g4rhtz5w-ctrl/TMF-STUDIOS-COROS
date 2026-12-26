@@ -12,7 +12,7 @@ const char* const kChordInfo[] = {
     "\xc3\x89pico: un\xc3\xadsono, 5\xc2\xaa arriba y octavas arriba y abajo.",
     "Latino: un\xc3\xadsono, 3\xc2\xaa arriba y 6\xc2\xaa abajo.",
     "Urbano: un\xc3\xadsono, 3\xc2\xaa arriba y octava abajo.",
-    "Un\xc3\xadsono: todos cantan la melod\xc3\xada.",
+        "Un\xc3\xadsono: todos cantan la melod\xc3\xad" "a.",
     "Manual: un\xc3\xadsono m\xc3\xa1s los intervalos que actives." };
 
 // Iconos dibujados sobre los botones
