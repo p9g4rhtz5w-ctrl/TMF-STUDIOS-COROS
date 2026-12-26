@@ -1,0 +1,28 @@
+name: Compilar Windows
+on: [push, workflow_dispatch]
+jobs:
+  build:
+    runs-on: windows-2022
+    steps:
+      - uses: actions/checkout@v4
+      - name: Configurar
+        run: cmake -S . -B build -G "Visual Studio 17 2022" -A x64
+      - name: Compilar
+        run: cmake --build build --config Release --parallel
+      - name: Probar
+        shell: bash
+        run: ./build/TMFTests_artefacts/Release/TMFTests.exe salida "build/TMFCoros_artefacts/Release/VST3/TMF STUDIOS COROS.vst3"
+      - name: Reunir archivos
+        if: always()
+        shell: pwsh
+        run: |
+          New-Item -ItemType Directory -Force entrega | Out-Null
+          foreach ($t in "TMFCoros","TMFCorosFX") {
+            Copy-Item -Recurse -Force "build/${t}_artefacts/Release/VST3/*.vst3" entrega
+            Copy-Item -Force "build/${t}_artefacts/Release/Standalone/*.exe" entrega
+          }
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: TMF-STUDIOS-COROS-Windows-x64
+          path: entrega
